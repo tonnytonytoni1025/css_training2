@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>理解負債解消トレーニング</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="all">
+
+        <h1 class="title">理解負債解消トレーニング</h1>
+        <p class="memo">【罫線メモ】
+            <br>囲み線はborderで表示。
+            <br>破線はdashed
+            <br>点線はdotted
+            <br>border-radius:00px 使えば四隅がカーブに。
+            <br>数値で湾曲が変化
+            <br>
+            <br>【ちょっと加工メモ】
+            <br>box-shadow: 0 15px 15px rgba(0, 0, 0, .3);
+            <br>これで影がつけられて、ちょいやってる感
+
+
+        </p>
+
+        <!-- 子要素の並ぶ向き row-->
+
+        <h1>1.flex-direction…子要素の並ぶ向き row(初期値)</h1>
+        <div class="container">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+        </div>
+
+
+        <h1>2.flex-direction…子要素の並ぶ向き row-riverse(反対向き)</h1>
+        <div class="container2">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+        </div>
+
+        <h1>3.flex-direction…子要素の並ぶ向き colum(縦向き)</h1>
+        <div class="container3">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+        </div>
+
+        <h1>4.flex-direction…子要素の並ぶ向き colum-reverse(逆-縦向き)</h1>
+        <div class="container4">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+        </div>
+
+        <h1>5.flex-wrap…子要素の折り返し nowrap(初期値)</h1>
+        <div class="container5">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+            <div class="item">item5 </div>
+            <div class="item">item6 </div>
+            <div class="item">item7 </div>
+            <div class="item">item8 </div>
+
+        </div>
+
+        <h1>6.flex-wrap…子要素の折り返し wrap(折り返し)</h1>
+        <div class="container6">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+            <div class="item">item5 </div>
+            <div class="item">item6 </div>
+            <div class="item">item7 </div>
+            <div class="item">item8 </div>
+
+        </div>
+
+        <h1>7.flex-wrap…子要素の折り返し wrap-reverse(逆折り返し)</h1>
+        <div class="container7">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+            <div class="item">item5 </div>
+            <div class="item">item6 </div>
+            <div class="item">item7 </div>
+            <div class="item">item8 </div>
+
+        </div>
+
+        <h1>8.flex-flow…flex-directionとflex-wrapをまとめて設定</h1>
+        <h2>row-reverseで逆向きに配置&wrap-reverseで逆向きに折り返し</h2>
+        <div class="container8">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+            <div class="item">item5 </div>
+            <div class="item">item6 </div>
+            <div class="item">item7 </div>
+            <div class="item">item8 </div>
+
+        </div>
+
+        <h1>9.justfy-content…水平方向の揃え flex-start</h1>
+        <div class="container9">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+
+        </div>
+
+        <h1>10.justfy-content…水平方向の揃え flex-start</h1>
+        <div class="container10">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+
+        </div>
+
+        <h1>11.justfy-content…水平方向の揃え flex-end(ケツにつく)</h1>
+        <div class="container11">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+
+        </div>
+
+        <h1>12.justfy-content…水平方向の揃え Center(中央)</h1>
+        <div class="container12">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+
+        </div>
+
+        <h1>13.justfy-content…水平方向の揃え space-bitween(幅に応じて)</h1>
+        <div class="container13">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+
+        </div>
+
+        <h1>14.【応用】justfy-content…水平方向の揃えspace-bitween&flex-wrap(幅に応じて&折り返し)</h1>
+        <div class="container14">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+
+        </div>
+
+        <h1>15.justfy-content…水平方向の揃え space-around(均等幅)</h1>
+        <div class="container15">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+
+        </div>
+
+        <h1>16.align-items…垂直方向の揃え stretch(初期値)</h1>
+        <div class="container16">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+
+        </div>
+
+        <h1>17.align-items…垂直方向の揃え flex-start(上に位置)</h1>
+        <div class="container17">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+
+        </div>
+
+        <h1>18.align-items…垂直方向の揃え flex-end(下に位置)</h1>
+        <div class="container18">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+
+        </div>
+
+        <h1>19.align-items…垂直方向の揃え center(中央)</h1>
+        <div class="container19">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+
+        </div>
+
+        <h1>20.align-items…垂直方向の揃え baseline(文字の下部がベース)</h1>
+        <div class="container20">
+            <div class="item1">item1 </div>
+            <div class="item2">item2 </div>
+            <div class="item3">item3 </div>
+            <div class="item4">item4 </div>
+
+        </div>
+
+        <div class="question">
+            <p class="question1">
+                <br>【メモ】
+                <br>ここはmarginもpaddingも20px
+                <br>改行すると、頭合わせになる。センタリングできないか。
+                <br><span class="highlight">→text-align:center；で解決</span>
+                <br>flex-direction:columを入れたら、改行問題が解決。
+                <br>before
+                <img src="./before.png" alt="">
+                <br>after
+                <img src="./after.png" alt="">
+                <br>【メモ】
+                <br>marginの上下左右は
+                <br>"margin: 10px 200px 10px 200px;
+                <br>これで指定。「,(カンマ)はだめ。space+pxを使う」
+                "
+            </p>
+
+            <div class="question2">
+                【メモ】
+                <br>cssの疑似要素ってなに？
+                <br>cssの207を触ると全てが崩壊
+                <br><span class="highlight">未解決</span>
+            </div>
+        </div>
+
+        <h1>21.align-Content…複数行にした時の揃え （初期値）</h1>
+        <div class="container21">
+            <div class="item">item1 </div>
+            <div class="item">item2 </div>
+            <div class="item">item3 </div>
+            <div class="item">item4 </div>
+
+        </div>
+    </div>
+    <script>
+
+    </script>
+</body>
+
+</html>

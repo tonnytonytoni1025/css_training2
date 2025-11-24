@@ -1,0 +1,381 @@
+.all {
+    background-color: rgb(209, 225, 240);
+    padding: 10px;
+    border-radius: 30px;
+    /* max-width: 1200px; */
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    border: 5px solid #ffffff;
+    background-color: yellow;
+    text-decoration: underline;
+    border-radius: 30px;
+    border: 2px dashed #000;
+    margin: 5%;
+    padding: 10px;
+    color: black;
+    -webkit-box-shadow: 0 3px 5px rgba(0, 0, 0, .3);
+    box-shadow: 0 15px 15px rgba(0, 0, 0, .3);
+
+}
+
+.memo {
+    display: flex;
+    justify-content: center;
+    background-color: #f0f8ff;
+    margin: auto;
+    max-width: 80%;
+    padding: 10px;
+    border: 2px dotted black;
+    text-align: center;
+}
+
+.item {
+    border: 1px solid rgb(163, 168, 236);
+    padding: 8px;
+    margin: 5px;
+    background-color: rgba(43, 121, 211, 0.89);
+    color: rgb(237, 237, 247);
+    width: 150px;
+    display: flex;
+    /* あなたは箱よ！という宣言！これ大事 */
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    width: auto;
+}
+
+.container2 {
+    color: rgb(197, 206, 223);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.container3 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.container4 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    display: flex;
+    flex-direction: column-reverse;
+}
+
+.container5 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    display: flex;
+    flex-wrap: nowrap;
+}
+
+.container6 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.container7 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    display: flex;
+    flex-wrap: wrap-reverse;
+}
+
+.container8 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    display: flex;
+    flex-flow: row-reverse wrap-reverse;
+}
+
+.container9 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+
+.container10 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.container11 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.container12 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.container13 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.container14 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.container15 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.container16 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    height: 200px;
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+}
+
+.container17 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    height: 150px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+}
+
+.container18 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    height: 150px;
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-end;
+}
+
+.container19 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    height: 150px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.container20 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    height: 150px;
+    display: flex;
+    justify-content: space-around;
+    align-items: baseline;
+    /* position: absolute; */
+}
+
+.container20::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 65px;
+    /* ベースラインの位置を調整 */
+    height: 2px;
+    background: black;
+    z-index: 1;
+}
+
+.item1 {
+    border: 1px solid rgb(163, 168, 236);
+    padding: 8px;
+    margin: 5px;
+    background-color: rgba(43, 121, 211, 0.89);
+    color: rgb(245, 221, 8);
+    font-weight: 900;
+    width: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.item2 {
+    border: 1px solid rgb(163, 168, 236);
+    padding: 15px;
+    margin: 20px;
+    background-color: rgba(25, 26, 27, 0.89);
+    color: rgb(211, 64, 20);
+    font-weight: 900;
+    width: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 50px;
+}
+
+.item3 {
+    border: 1px solid rgb(163, 168, 236);
+    padding-top: 20px;
+    margin: 5px;
+    background-color: rgba(34, 29, 6, 0.815);
+    color: rgb(3, 228, 71);
+    font-weight: 900;
+    width: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.item4 {
+    border: 1px solid rgb(163, 168, 236);
+    padding-bottom: 30px;
+    padding-left: 20px;
+    padding-right: 50px;
+    margin: 5px;
+    background-color: rgba(120, 223, 24, 0.89);
+    color: rgb(59, 47, 216);
+    font-weight: 900;
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 70px;
+}
+
+
+
+.question {
+    background-color: rgb(245, 218, 218);
+    /* width: 70%; */
+    display: flex;
+    flex-direction: column;
+    margin: 10px 200px 10px 200px;
+    /* padding: 5px; */
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.question1 {
+    background-color: #f0f8ff;
+    /* width: 70%; */
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    padding: 20px;
+    text-align: center;
+    flex-direction: column;
+
+
+}
+
+.question img {
+    width: 80%;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+
+.question2 {
+    background-color: azure;
+    width: 500px;
+    display: flex;
+    margin: auto;
+    margin-bottom: 20px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+
+
+
+}
+
+.highlight {
+    color: red;
+    font-weight: bolder;
+    display: inline-block;
+    text-align: center;
+
+}
+
+
+.container21 {
+    color: rgb(109, 150, 228);
+    background-color: #f0f8ff;
+    border: 2px solid rgb(50, 152, 219);
+    padding: 10px;
+    height: 150px;
+    display: flex;
+    justify-content: space-around;
+}
